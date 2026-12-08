@@ -1,5 +1,12 @@
 # Changelog
 
+## [5.0.1](https://github.com/sous-chefs/winrm/compare/v5.0.0...v5.0.1) (2026-12-08)
+
+
+### Bug Fixes
+
+* **ci:** grant PR title validation access ([5f1d118](https://github.com/sous-chefs/winrm/commit/5f1d1180e7435fd0ed081cb4353751c07d5a7af4))
+
 ## [5.0.0](https://github.com/sous-chefs/winrm/compare/v4.0.3...v5.0.0) (2026-06-18)
 
 
